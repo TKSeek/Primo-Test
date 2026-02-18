@@ -1,0 +1,26 @@
+{
+  "name": "sorting",
+  "version": "1.0.0",
+  "description": "Merge 3 sorted array (2 ascending, 1 descending)and sort them without using sort function",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TKSeek/Primo-Test.git"
+  },
+  "author": "Pannapat Suemklang",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TKSeek/Primo-Test/issues"
+  },
+  "homepage": "https://github.com/TKSeek/Primo-Test#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
