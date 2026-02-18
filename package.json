@@ -2,7 +2,7 @@
   "name": "sorting",
   "version": "1.0.0",
   "description": "Merge 3 sorted array (2 ascending, 1 descending)and sort them without using sort function",
-  "main": "index.js",
+  "main": "src/merge.ts",
   "scripts": {
     "test": "jest"
   },

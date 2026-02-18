@@ -18,9 +18,9 @@ export function merge(
         c2 < collection_2.length ||
         c3 < reverse_3.length
     ) {
-        const val1 = c1 < collection_1.length ? collection_1[c1]: Infinity;
-        const val2 = c2 < collection_2.length ? collection_2[c2]: Infinity;
-        const val3 = c3 < reverse_3.length ? reverse_3[c3]: Infinity;
+        const val1 = c1 < collection_1.length ? collection_1[c1] ?? Infinity: Infinity;
+        const val2 = c2 < collection_2.length ? collection_2[c2] ?? Infinity: Infinity;
+        const val3 = c3 < reverse_3.length ? reverse_3[c3] ?? Infinity: Infinity;
 
         const min = Math.min(val1, val2, val3);
 
